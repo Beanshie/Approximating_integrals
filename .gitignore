@@ -1,0 +1,15 @@
+# Ignoruj ustawienia VS Code
+.vscode/
+
+# Ignoruj folder z plikami po kompilacji
+build/
+bin/
+obj/
+
+# Ignoruj pliki wykonywalne (Windows)
+*.exe
+*.out
+*.csv
+
+# Ignoruj folder z danymi wyjściowymi (jeśli nie chcesz go na GitHubie)
+dane_wyjsciowe/..
