@@ -1,15 +1,9 @@
-Instrukcja uruchomienia
+Running Instructions
 
-Wymagania:
-Kompilator C++, narzędzie make, Python 3.
-Zalecane wtyczki VS Code: C/C++, Python, Makefile Tools.
+Requirements: C++ compiler, make tool, Python 3. Recommended VS Code extensions: C/C++, Python, Makefile Tools.
 
-Krok 1: C++ (obliczenia)
-W terminalu VS Code wpisz: make
-Potem odpal: .\app_calki.exe (na Windowsie) albo ./app_calki (Mac/Linux).
-Możesz też po prostu kliknąć Build i Play w zakładce wtyczki Makefile Tools.
-Kompilator sam stworzy folder dane_wyjsciowe i wrzuci tam pliki csv.
+Step 1: C++ (calculations) In the VS Code terminal, type: make
+Then run: .\app_calki.exe (on Windows) or ./app_calki (Mac/Linux). You can also just click Build and Play in the Makefile Tools extension tab. The compiler will automatically create a dane_wyjsciowe folder and put the .csv files there.
 
-Krok 2: Python (wykresy)
-W terminalu wpisz: pip install pandas numpy matplotlib
-Otworz skrypt Pythona i kliknij przycisk Play w prawym górnym rogu edytora.
+Step 2: Python (charts) In the terminal, type: pip install pandas numpy matplotlib
+Open the Python script and click the Play button in the top-right corner of the editor.
